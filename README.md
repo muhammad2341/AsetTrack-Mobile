@@ -15,3 +15,16 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+# instalisasi fvm
+
+git clone project
+cd project
+dart pub global activate fvm
+fvm install
+fvm use
+fvm flutter pub get
+
+# run
+
+fvm flutter run
