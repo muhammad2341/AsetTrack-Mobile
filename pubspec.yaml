@@ -59,6 +59,7 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/logo.png
+    - assets/gambar/logo.png
 
   fonts:
     - family: Montserrat
